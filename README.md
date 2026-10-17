@@ -1,13 +1,32 @@
-<h1 align="center">Hi all, I'm Batorshikh 👋</h1>
+<h1 align="center">Hi, I'm Batorshikh 👋</h1>
+<p align="center"><b>Forward Deployed / Platform Engineer</b> · AI agents · Kubernetes · Full-stack (Go, TypeScript)</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/batorshih-gombojav-b2310b173/">LinkedIn</a> ·
+  <a href="mailto:orshihorshhoo@gmail.com">orshihorshhoo@gmail.com</a>
+</p>
 
-<details>	
-  <summary><b>⚡ Github Stats</b></summary>
+## A day in my life
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=orshih6&show_icons=true&hide_border=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=orshih6&show_icons=true&hide_border=true&layout=compact&langs_count=10&exclude_repo=boxshop,bella,taracode,university,newsfeed,devtools"/>
-</details>
+- 🤖 Claude Code and I are basically coworkers now. It writes the code, I take the credit
+- ☕ Powered by milk tea and the quiet hope that prod stays green
+- 🛠️ I run my own servers, so when something breaks at 3am, the on-call engineer is also me
+- 🐛 Every bug is just a feature that hasn't introduced itself yet
+- 🏔️ Shipping from Ulaanbaatar, where it's −30°C outside and my laptop fan is the heater
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=orshih6&label=Profile%20views&color=0e75b6&style=flat" alt="orshih6" /> </p>
+## Open source
 
-- 📫 How to reach me **orshihorshhoo@gmail.com**
+- [**webmail**](https://github.com/orshih6/webmail): a fast, secure IMAP/SMTP email client (Rust + Svelte), used every day by my email customers
+- [**billing**](https://github.com/orshih6/billing): multi-tenant billing in Go with a double-entry ledger and signed webhooks
+- [**meetify**](https://github.com/orshih6/meetify): local-first Electron app that records meetings, transcribes live and summarises with AI agents
+- [**mn-sms**](https://github.com/orshih6/mn-sms): send SMS through any Mongolian mobile operator from one package
+- [**ebarimtv3**](https://github.com/orshih6/ebarimtv3): ready-to-run setup for Mongolia's eBarimt tax receipt system
+- [**iphone-mirror-mcp**](https://github.com/orshih6/iphone-mirror-mcp): lets an AI assistant see and use a real iPhone
+- [**claude-handoff**](https://github.com/orshih6/claude-handoff): move an AI coding session to a server and back without losing it
+- [**ytctl**](https://github.com/orshih6/ytctl): upload and manage YouTube videos from the terminal
 
+## Upstream contributions
+
+[better-auth](https://github.com/better-auth/better-auth/pull/8158) ·
+[Tabularis](https://github.com/TabularisDB/tabularis/pull/1099) ·
+[deja-vu](https://github.com/vshulcz/deja-vu/pull/5036) ·
+[Gophenberg](https://github.com/gopherium/gophenberg/pull/456)
