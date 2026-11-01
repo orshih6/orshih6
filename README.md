@@ -23,3 +23,6 @@
 - [**iphone-mirror-mcp**](https://github.com/orshih6/iphone-mirror-mcp): lets an AI assistant see and use a real iPhone
 - [**claude-handoff**](https://github.com/orshih6/claude-handoff): move an AI coding session to a server and back without losing it
 - [**ytctl**](https://github.com/orshih6/ytctl): upload and manage YouTube videos from the terminal
+- [**pikactl**](https://github.com/orshih6/pikactl): run every Pika API operation (video, image, audio) from the terminal, with a price quote before spending
+- [**metaadsctl**](https://github.com/orshih6/metaadsctl): manage Facebook and Instagram ads from the terminal or an AI assistant
+- [**uneguictl**](https://github.com/orshih6/uneguictl): search unegui.mn, Mongolia's classifieds site, from the terminal
