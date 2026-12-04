@@ -5,6 +5,17 @@
   <a href="mailto:orshihorshhoo@gmail.com">orshihorshhoo@gmail.com</a>
 </p>
 
+> [!NOTE]
+> 🟢 **I'm open to work.** I'm looking for my next role as an **AI Engineer**, **Forward Deployed Engineer** or **Platform Engineer**.
+> If your team is hiring, email me at [orshihorshhoo@gmail.com](mailto:orshihorshhoo@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/batorshih-gombojav-b2310b173/).
+
+## What I can do for your team
+
+- **AI engineering:** I build LLM agents that do real work: MCP servers, Claude Code skills, and agents that run in sandboxes and ask a human before risky steps
+- **Forward deployed:** I sit with the customer, find the real problem and ship a working fix fast. I've built ERP, payments and email products for real Mongolian businesses
+- **Platform:** I run my own Kubernetes clusters (k0s, Gateway API, cert-manager, Argo CD GitOps, gVisor sandboxes, Postgres) with apps in production on them
+- **Full-stack:** Go, TypeScript/Next.js, React, Rust, Postgres
+
 ## A day in my life
 
 - 🤖 Claude Code and I are basically coworkers now. It writes the code, I take the credit
