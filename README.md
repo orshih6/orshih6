@@ -35,8 +35,8 @@
 
 ### 🤖 AI agents & MCP
 - [**iphone-mirror-mcp**](https://github.com/orshih6/iphone-mirror-mcp): lets an AI assistant see and use a real iPhone
+- [**claude-mem-rs**](https://github.com/orshih6/claude-mem-rs): memory across Claude Code sessions, self-hosted and free in one Rust binary, with keyword + vector search over past work
 - [**claude-handoff**](https://github.com/orshih6/claude-handoff): move an AI coding session to a server and back without losing it
-- [**skills**](https://github.com/orshih6/skills): Claude Code skills, like running many tasks in parallel sessions and managing them from one
 - [**metaadsctl**](https://github.com/orshih6/metaadsctl): manage Facebook and Instagram ads from the terminal or an AI assistant
 - [**zeroclaw-ui**](https://github.com/orshih6/zeroclaw-ui): a Claude-style web UI for the ZeroClaw agent
 
