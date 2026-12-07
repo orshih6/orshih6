@@ -34,6 +34,7 @@
 - [**emartmallctl**](https://github.com/orshih6/emartmallctl): search Emart Mongolia's prices, discounts and orders from the terminal
 
 ### 🤖 AI agents & MCP
+- [**claude-agent-sdk-go**](https://github.com/orshih6/claude-agent-sdk-go): Claude Agent SDK for Go, an unofficial port of Anthropic's Python and TypeScript SDKs, with the official tests ported
 - [**iphone-mirror-mcp**](https://github.com/orshih6/iphone-mirror-mcp): lets an AI assistant see and use a real iPhone
 - [**claude-mem-rs**](https://github.com/orshih6/claude-mem-rs): memory across Claude Code sessions, self-hosted and free in one Rust binary, with keyword + vector search over past work
 - [**claude-handoff**](https://github.com/orshih6/claude-handoff): move an AI coding session to a server and back without losing it
