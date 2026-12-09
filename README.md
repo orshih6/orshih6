@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Batorshikh 👋</h1>
-<p align="center"><b>Forward Deployed / Platform Engineer</b> · AI agents · Kubernetes · Full-stack (Go, TypeScript)</p>
+<p align="center"><b>AI / Forward Deployed / Platform Engineer</b> · AI agents · Kubernetes · Full-stack in any language</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/batorshih-gombojav-b2310b173/">LinkedIn</a> ·
   <a href="mailto:orshihorshhoo@gmail.com">orshihorshhoo@gmail.com</a>
@@ -11,18 +11,10 @@
 
 ## What I can do for your team
 
-- **AI engineering:** I build LLM agents that do real work: MCP servers, Claude Code skills, and agents that run in sandboxes and ask a human before risky steps
-- **Forward deployed:** I sit with the customer, find the real problem and ship a working fix fast. I've built ERP, payments and email products for real Mongolian businesses
-- **Platform:** I run my own Kubernetes clusters (k0s, Gateway API, cert-manager, Argo CD GitOps, gVisor sandboxes, Postgres) with apps in production on them
-- **Full-stack:** Go, TypeScript/Next.js, React, Rust, Postgres
-
-## A day in my life
-
-- 🤖 Claude Code and I are basically coworkers now. It writes the code, I take the credit
-- ☕ Powered by milk tea and the quiet hope that prod stays green
-- 🛠️ I run my own servers, so when something breaks at 3am, the on-call engineer is also me
-- 🐛 Every bug is just a feature that hasn't introduced itself yet
-- 🏔️ Shipping from Ulaanbaatar, where it's −30°C outside and my laptop fan is the heater
+- **AI engineering:** I build agents that do real work, not demos. I wrote and maintain a Go port of the Claude Agent SDK (hooks, tool permissions, in-process MCP tools, sessions) and run it in production services: an app builder where Claude Code builds and publishes apps inside per-project gVisor sandboxes, a security scanner that has an agent confirm findings before a human approves the report, and a RAG support assistant on pgvector that streams replies and hands over to a person. MCP servers, tool calling, human approval before risky steps, Mastra pipelines for bank-statement classification
+- **Forward deployed:** I work with the customer, find the real problem and ship the fix. As founding engineer at MFlow I took Wellzo from an empty repo to the App Store in about 2.5 months: architecture, six Fastify APIs, four Next.js apps, iOS and Android apps, four payment providers and the eBarimt tax integration. Before that: an ERP (projects, purchasing, warehouse, HR) for a local company, POS backends wired into Khan Bank, QPay and eBarimt, and data integration for Oyu Tolgoi with the client's own teams
+- **Platform / DevOps:** I own production delivery end to end. At Wellzo: dev, staging and prod environments, tracing and metrics with OpenTelemetry and SigNoz, and mobile releases with EAS Build and OTA updates (channels, runtime versions, TestFlight, Play bundles). At Andorean: a KubeEdge fleet of Raspberry Pi nodes mounted on excavators, streaming sensor data over MQTT and Kafka, plus Kubernetes and Jenkins CI/CD for the backend. Kubernetes, Argo CD GitOps, Envoy Gateway, PostgreSQL and Redis operations, Docker, Google Cloud, Linux. 8+ years in production, led a team of 3
+- **Full-stack, any language:** I'm not tied to one stack and pick up new languages fast. Shipped production code in Go, TypeScript/JavaScript, Python, Java (Spring Boot, Quarkus), Rust and SQL, from backends and APIs to Next.js, React, Svelte, React Native and Electron front ends
 
 ## Open source
 
@@ -47,7 +39,7 @@
 - [**ytctl**](https://github.com/orshih6/ytctl): upload and manage YouTube videos from the terminal
 
 ### 🧱 Infrastructure & products
-- [**webmail**](https://github.com/orshih6/webmail): a fast, secure IMAP/SMTP email client (Rust + Svelte), used every day by my email customers
+- [**webmail**](https://github.com/orshih6/webmail): a fast, secure IMAP/SMTP email client (Rust + Svelte), the webmail of my email hosting product
 - [**billing**](https://github.com/orshih6/billing): multi-tenant billing in Go with a double-entry ledger and signed webhooks
 - [**meetify**](https://github.com/orshih6/meetify): local-first Electron app that records meetings, transcribes live and summarises with AI agents
 
